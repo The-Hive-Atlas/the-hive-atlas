@@ -99,7 +99,7 @@ Researchers, apiary programs, and beekeepers anywhere in the world can share dat
 
 ## Contact
 
-Founded by Mohamed Alburaki, Shayne Madella, and Nathalie Steinhauer. Email **contact@thehiveatlas.com**.
+Email **contact@thehiveatlas.com**.
 
 ## Disclaimer
 
